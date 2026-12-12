@@ -9,7 +9,7 @@ on:
 env: 
     MONGO_URI: ‘mongodb+srv://supercluster.d83jj.mongodb.net/superData'
     MONGO_USERNAME: superuser
-    MONGO_PASSWORD: SuperPassword
+    MONGO_PASSWORD: ${{ secrets.MONGO_PASSWORD }}
     
 jobs:
     unit-testing:
@@ -22,7 +22,7 @@ jobs:
         - name: Setup NodeJS Version
           uses: actions/setup-node@v4
           with:
-            node-version: 20
+            node-version: 24
     
         - name: Install Dependencies
           run: npm install
