@@ -50,7 +50,7 @@ jobs:
         - name: Install Dependencies
           run: npm install
         - name: Run Code-coverage command
-          continue-on-error: tru
+          continue-on-error: true
           run: npm run code-coverage
         - name: Upload Code-Coverage Reports
           uses: actions/upload-artifact@v4
